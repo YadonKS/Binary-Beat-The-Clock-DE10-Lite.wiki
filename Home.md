@@ -8,7 +8,12 @@ The project showcases an interesting example of the cohesive interaction between
 
 When the game starts, both player’s countdown timers start at 30 seconds and the timer values are displayed on the first two and the last two seven-segment displays of the FPGA (see below for visual explanations). One of the player’s timers start immediately counting down and they will have to input the binary value displayed on the middle two hexes using their switches (first 5 switches from the left on the FPGA board are for player 1’s inputs and the remaining 5 are for player 2’s inputs). When the starting player guesses the switch combination (binary combination) correctly, their timer pauses and the other player’s timer starts counting down. This process  is repeated until one of the players’ timer reaches zero, which results in the other player winning.
 
+![Screenshot 2024-12-04 181213](https://github.com/user-attachments/assets/8852136e-7e64-4655-a099-3a257e12c60f)
+
 The winner of the game is indicated on the last seven-segment display using the player number:
 Player 1 wins or Player 2 wins  
+
+![Screenshot 2024-12-04 182046](https://github.com/user-attachments/assets/bc9e536e-c1e7-42c8-a0b5-cdd700012305)
+
 
 
